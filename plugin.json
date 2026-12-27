@@ -1,0 +1,47 @@
+{
+  "name": "Skyz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Skyz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "SKYZ",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Decay"
+    },
+    {
+      "parameter": 5,
+      "label": "Shimmer"
+    },
+    {
+      "parameter": 6,
+      "label": "Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 7,
+      "label": "Verb"
+    },
+    {
+      "parameter": 8,
+      "label": "Mod"
+    },
+    {
+      "parameter": 4,
+      "label": "High"
+    }
+  ],
+  "file32": "VST/skyz-arm32.so",
+  "file64": "VST/skyz-arm64.so",
+  "description": "A sky-blue reverb pedal: plate, room and spring, a shimmer that climbs inside the tail, a gently swaying tank and a favourite under your foot.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

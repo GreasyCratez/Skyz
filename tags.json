@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "skyz",
+  "kind": "effect",
+  "style": "reverb",
+  "family": "Verb",
+  "tags": [
+    "shimmer",
+    "ambient",
+    "spring",
+    "freeze",
+    "pedal-style",
+    "circuit-bent"
+  ],
+  "clap": [
+    "audio-effect",
+    "reverb",
+    "stereo"
+  ],
+  "vst3": "Fx|Reverb"
+}
